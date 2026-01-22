@@ -1,0 +1,10 @@
+python-dotenv
+pydantic
+langchain-google-genai
+langchain-openai
+langchain-anthropic
+langchain-core
+langchain-community
+langchain-classic
+duckduckgo-search
+wikipedia
