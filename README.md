@@ -1,4 +1,4 @@
-# AI Agent
+# AI Research Assistant
 
 ## Description
 
